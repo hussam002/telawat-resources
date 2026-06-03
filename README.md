@@ -1,0 +1,1 @@
+# telawat-resources
